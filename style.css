@@ -1,0 +1,164 @@
+.desktop {
+  background: linear-gradient(
+    180deg,
+    rgba(233, 215, 163, 1) 0%,
+    rgba(124, 157, 232, 1) 100%
+  );
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .image {
+  position: absolute;
+  top: 265px;
+  left: 29px;
+  width: 407px;
+  height: 407px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 56%;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 216px;
+  background-color: #946c6c;
+  opacity: 0.35;
+}
+
+.desktop .VOLLY {
+  position: absolute;
+  top: 19px;
+  left: 76px;
+  width: 191px;
+  height: 191px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 59%;
+}
+
+.desktop .halo-saya-adalah {
+  position: absolute;
+  top: 478px;
+  left: 480px;
+  width: 680px;
+  height: 260px;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 86px;
+  left: 407px;
+  width: 130px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 86px;
+  left: 616px;
+  width: 208px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 86px;
+  left: 903px;
+  width: 167px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 86px;
+  left: 1149px;
+  width: 199px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 343px;
+  left: 472px;
+  width: 668px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 70px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop {
+  background: linear-gradient(
+    180deg,
+    rgba(124, 157, 232, 1) 0%,
+    rgba(233, 215, 163, 1) 100%
+  );
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .image {
+  position: absolute;
+  top: 132px;
+  left: 34px;
+  width: 426px;
+  height: 426px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .memulai-permainan {
+  position: absolute;
+  top: 262px;
+  left: 452px;
+  width: 931px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 154px;
+  left: 522px;
+  width: 808px;
+  font-family: "Kaisei HarunoUmi-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 70px;
+  letter-spacing: 0;
+  line-height: normal;
+}
